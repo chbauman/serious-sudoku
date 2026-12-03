@@ -1203,11 +1203,7 @@ function restart() {
         inputCustomSudoku();
     }
     log("Restarting");
-    elapsedMs = 0;
     winShown = false;
-    autoFillUsed = false;
-    mistakesUsed = false;
-    resetGameFacts();
     timing = puzzleId !== null && sudLvl >= 0;
     updateTimer();
     elsewhere();
